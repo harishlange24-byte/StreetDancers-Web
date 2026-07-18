@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Street Dancer's Academy</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        .navbar-brand img {
+            width: 40px;
+            height: 40px;
+        }
+
+        #first-line,
+        #second-line {
+            font-weight: bold;
+            text-align: center;
+        }
+
+        #first-line {
+            font-size: 40px;
+        }
+
+        #second-line {
+            font-size: 25px;
+            margin-bottom: 30px;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .event-section {
+            background: url('garba img.jpg') no-repeat center center/cover;
+            height: 400px;
+            position: relative;
+        }
+
+        .event-section a {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .cards-section img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .Youtube iframe,
+        .Instagram iframe {
+            width: 100%;
+            height: 300px;
+        }
+
+        .bg-img {
+            background-image: url("black.jpg");
+            background-size: cover;
+            padding: 40px 20px;
+        }
+
+        .bg-img form {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .bg-img input,
+        .bg-img select,
+        .bg-img button {
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #111;
+        }
+
+        @media (max-width: 768px) {
+            #first-line {
+                font-size: 30px;
+            }
+
+            #second-line {
+                font-size: 20px;
+            }
+
+            .event-section {
+                height: 250px;
+            }
+
+            .Youtube iframe,
+            .Instagram iframe {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">
+            <img src="logo.png" alt="Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#classes">Classes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="text-center mt-4">
+        <div id="first-line">Welcome To The Street Dancer's Academy</div>
+        <div id="second-line">Dance is the hidden language of the soul</div>
+    </div>
+
+    <div id="demo" class="carousel slide mt-3" data-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="carousel1.jpg" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="carousel2.jpg" alt="Slide 2">
+            </div>
+            <div class="carousel-item">
+                <img src="carousel3.jpg" alt="Slide 3">
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#demo" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#demo" role="button" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+    </div>
+
+    <div class="event-section text-center">
+        <a href="Garba form .html" class="btn btn-light btn-lg">Register Now</a>
+    </div>
+
+    <div class="container mt-5">
+        <div class="row cards-section">
+            <div class="col-md-4 mb-4">
+                <img src="el1.jpg" alt="Event 1">
+            </div>
+            <div class="col-md-4 mb-4">
+                <img src="el2.jpg" alt="Event 2">
+            </div>
+            <div class="col-md-4 mb-4">
+                <img src="el3.jpg" alt="Event 3">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-4 Youtube">
+                <iframe src="https://www.youtube.com/embed/HYkUFkN_XtE" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="col-md-6 mb-4 Instagram">
+                <iframe src="https://www.instagram.com/p/C7lC6XQPRuI/embed" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-img" id="contact">
+        <form action="connect.php" method="POST">
+            <h3 class="text-white text-center mb-4">Register Now</h3>
+            <input type="text" placeholder="Your Name" name="name" required>
+            <input type="number" placeholder="Age" name="age" required>
+            <input type="tel" placeholder="Phone Number" name="phone" required>
+            <select name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>All rights reserved. Designed by The Street Dancer's Academy</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

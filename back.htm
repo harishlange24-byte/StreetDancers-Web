@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: gradientBG(-45deg, #C48CB3,#E5C9D7, #83A6CE, #26415E);
+      
+      /*background: linear-gradient(#0A7075, #069C96, #6BA3BE);/*
+      background-size: 1000% 1000%;
+      /*animation: gradientBG 5s ease infinite;*/
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    .highlight{
+      background-color: yellow;
+      color:black;
+      font-weight: bold;
+    }
+    .active{
+      border: 2px solid red;
+      padding: 10px;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- your login or registration form here -->
+   <p class="info">hello</p>
+   <h2 id="text">Hello street dnacer</h2>
+   <button onclick="addclass()">Add Highlight</button>
+   <button onclick="removeclass()">Remove Highlight</button>
+   <button onclick="toggleclass()">Toggle Highlight</button>
+   <button onclick="checkclass()">Check Highlight</button>
+   <p id="result"></p>
+
+   <div id="box">
+    <h1>yo</h1>
+    <button onclick="changetext()">click me aaaahhhhyaa</button>
+    <p id="text1">Original</p>
+  </div>
+
+  <input type="text" id="taskinput" placeholder="enter tast lwde">
+  <button onclick="taskinput()">add task</button>
+  <ul id="tasklist"></ul>
+  <p id="tesk">Add some task</p>
+
+  <button onclick="replaceWithAnimation()">Replace with Animated Text</button>
+
+   <script>
+    function replaceWithAnimation() {
+  const new1 = document.createElement("p");
+  new1.textContent = "I am added dynamically with animation!";
+  new1.classList.add("fade-in");
+
+  const old = document.getElementById("title");
+  old.replaceWith(newPara);
+}
+    function taskinput(){
+      const input = document.getElementById("taskinput");
+      const newtask = document.createElement("li");
+      newtask.textContent = input.value;
+      document.getElementById("tasklist").appendChild(newtask);
+      input.value = "";
+      const result = document.getElementById("tesk").textContent = "Added successfully";
+        
+    }
+    function changetext(){
+      document.getElementById("text1").innerHTML="<h1>le lwda lena mera behenchod</h1>";
+    }
+    const newpara = document.createElement("p");
+    newpara.textContent = "i am added dynamically";
+    //document.getElementById("box").appendChild(newpara);
+    const old = document.querySelector("h1");
+    old.replaceWith(newpara);
+    
+    const textElement = document.getElementById("text");
+    const result = document.getElementById("result");
+
+    function addclass(){
+      textElement.classList.add("highlight");
+      result.textContent  = "highligh added";
+    }
+    function removeclass(){
+      textElement.classList.remove("highlight");
+      result.textContent  = "highligh removed";
+    }
+    function toggleclass(){
+      textElement.classList.toggle("highlight");
+      result.textContent  = "active";
+    }
+    function checkclass(){
+      if(textElement.classList.contains("highlight")){
+      result.textContent  = "highligh exist";
+      }else{
+        result.textContent = "highlight not exist";
+      }
+    }
+   </script>
+</body>
+</html>
